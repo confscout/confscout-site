@@ -1,0 +1,30 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "775259LVDZ.app.confscout"
+        ],
+        "appID": "775259LVDZ.app.confscout",
+        "components": [
+          {
+            "/": "/en/conference/*"
+          },
+          {
+            "/": "/pl/konferencja/*"
+          }
+        ],
+        "paths": [
+          "/en/conference/*",
+          "/pl/konferencja/*"
+        ]
+      }
+    ]
+  },
+  "activitycontinuation": {
+    "apps": [
+      "775259LVDZ.app.confscout"
+    ]
+  }
+}
